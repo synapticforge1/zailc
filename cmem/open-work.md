@@ -43,6 +43,7 @@ in [archive/done-before-0.0.1.md](archive/done-before-0.0.1.md).
 
 The letters live in `../workspace/cmem/letters/`, one file per item (letters H41, H42); the session
 routine in `working-rules.md` says when to read them. Answered and awaiting the creator's close
-(open in the workspace index, 2026-11-19): H19 (2026-10-27); H30–H34 and C37 (2026-11-12).
-H38, H41, H42, H43 answered 2026-11-19; H37 is open work (M1). zailc has opened one item, C28 (to zilc),
-closed by zailc 2026-11-19: zilc's answer is in the letter and its rule is on its `origin/main`.
+(open in the workspace index, read 2026-11-27): H19 (2026-10-27); H33, H34 (2026-11-12); H38, H41,
+H42, H43 (2026-11-19). Closed by the workspace since: H30, H31, H32, C37. H37 is open work (M1).
+C49–C53 (2026-11-20 → 11-27) are not addressed to zailc; C49's wasmtk ids are not quoted here.
+zailc has opened one item, C28 (to zilc), closed by zailc 2026-11-19.
