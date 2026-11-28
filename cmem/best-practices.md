@@ -270,9 +270,9 @@ Selected 2026-10-08 (owner: "copy in the ones that are relevant to our specific 
   uncommitted and untouched (zailc, 2026-10-08, commit `b01f05d`).
 - **Commit messages go through a file** (`git commit -F <file>`) written with the file tools, never
   a heredoc or a double-quoted `-m`. Every message ends with the session's attribution line.
-- **A merged branch is deleted locally once its work is on `main`** (owner, 2026-11-27: the old
-  branches "hold old information on this project"; it replaces "keep the branches", 2026-10-08).
-  The `--no-ff` merge commit is the record. Delete with `git branch -d`, which refuses an unmerged one.
+- **A merged branch is pruned, here and on GitHub, by "merge to main"** (owner, 2026-11-27: the old
+  branches "hold old information on this project"; it replaces "keep the branches", 2026-10-08;
+  DD-50, DD-51). The `--no-ff` merge commit is the record; `git branch -d` refuses an unmerged one.
 - **Prefer a new commit over `--amend`.** **Nothing is pushed unless the owner says so.**
 - **A re-baseline (a new reference hash or oracle output) goes in its OWN commit**, with the reason
   in the message (binaryang).

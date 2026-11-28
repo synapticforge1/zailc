@@ -87,6 +87,15 @@ floor: `../workspace/cmem/working-rules.md` and `tooling-rules.md`; this repo's 
 Each command includes the one before it, and none goes further than its own word (a "commit"
 never pushes, a "push" never releases). This repo's own gate and merge rules apply at each step.
 
+**zailc's words, in place of "push" and "release" above (owner, 2026-11-27; DD-51):**
+
+- **"push"** — perform "commit", then push the working branch to its branch on GitHub and read it
+  back with `git ls-remote`. Nothing is merged; `main` does not change.
+- **"merge to main"** — perform "push", then merge the working branch into `main` with `--no-ff`,
+  push `main` and read it back, then prune the branch: `git push origin --delete <branch>`, then
+  `git branch -d <branch>` (it refuses an unmerged one). `main` is the only long-lived branch.
+- **"release"** — perform "merge to main", then the release process as above.
+
 **Three more (owner, 2026-11-12; letter H35):**
 **"review"** (a targeted agent code review, its § 2), **"security review"** (its § 3, seven
 surfaces) and **"hardening review"** (its § 4, seven axes). A review never commits, pushes or

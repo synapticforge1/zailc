@@ -112,3 +112,12 @@ superseded: steps 2 and 3 are zilc's since 2026-10-27 (DD-31), and zailc is a cl
   upstream's `pas-pizlo-release-*`) and by hash where names coincide (`libyolounwind.a`). Only the panic's pid
   and ASLR addresses are normalised; the stock binary runs twice so self-variation is not reported as a
   difference
+
+- **DD-41 · 2026-11-05** — ❌ **Considered and DROPPED the same day: a stage 6 for Go** through an LLVM-based
+  Go compiler (TinyGo, Gollvm or LLGo). Owner: "Lets add as a step 6 …", then, after the assessment, "maybe
+  that was a bad idea. lets scrap that one." Do not re-propose without new facts
+  *Why:* The assessment that preceded the drop (full text: `git show f5a2f2d:cmem/roadmap.md`, § "The
+  development stages"): the pass could take their LLVM IR, but the cost was porting Go's runtime (its GC,
+  scheduler, moving stacks, pointer↔integer casts, assembly) onto Fil-C's model, matching the LLVM version,
+  and breaking the clean slate's "fully Zig" rule (the front ends are Go or C++); the gain was limited because
+  Go is already memory-safe outside `unsafe` and cgo

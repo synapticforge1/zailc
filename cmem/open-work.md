@@ -46,4 +46,6 @@ routine in `working-rules.md` says when to read them. Answered and awaiting the 
 (open in the workspace index, read 2026-11-27): H19 (2026-10-27); H33, H34 (2026-11-12); H38, H41,
 H42, H43 (2026-11-19). Closed by the workspace since: H30, H31, H32, C37. H37 is open work (M1).
 C49–C53 (2026-11-20 → 11-27) are not addressed to zailc; C49's wasmtk ids are not quoted here.
-zailc has opened one item, C28 (to zilc), closed by zailc 2026-11-19.
+Opened by zailc (zailc verifies and closes): C28 (to zilc), closed 2026-11-19; **C54** (2026-11-27, to
+the workspace): the owner's "push" / "merge to main" for Tooling rule 12 — close once rule 12 says them
+or the workspace records them as zailc's alone.
