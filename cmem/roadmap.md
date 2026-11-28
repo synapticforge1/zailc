@@ -74,7 +74,7 @@ output, exit code and safety traps — `oracle.md`); only then does the next one
   *what it first pulls in:* the zail front end, `zail.json`, `zail-modules`
 
 A stage 6 for Go (TinyGo, Gollvm or LLGo) was considered and dropped on 2026-11-05 (owner);
-the reasons are in `design-decisions.md`.
+the reasons are DD-41 in `archive/decisions-0.686.md`.
 
 The order of work above stays: the runtime in Zig is built as stages 2–4 need it, and the libc
 grows function by function from what their examples call.

@@ -4,7 +4,7 @@ Last verified: 2026-11-19. One item per decision, IDs `DD-NN` (numbered 2026-11-
 rows stood). Elsewhere: the zail language (DD-27–30, 34, 39, 42, and its open questions DD-44–48) in
 [zail-language.md](zail-language.md); the Zig version path (DD-49) in
 [zig-version-path.md](zig-version-path.md); the 0.686 work and superseded items (DD-03–06, 08, 12–16,
-19, 21, 22) in [archive/decisions-0.686.md](archive/decisions-0.686.md).
+19, 21, 22, 41) in [archive/decisions-0.686.md](archive/decisions-0.686.md).
 
 ## Decisions made
 
@@ -255,15 +255,6 @@ rows stood). Elsewhere: the zail language (DD-27–30, 34, 39, 42, and its open 
   current tree; otherwise Fil-C's own C++ tests through stock Fil-C. Full table: `roadmap.md` § "The
   development stages"
 
-- **DD-41 · 2026-11-05** — ❌ **Considered and DROPPED the same day: a stage 6 for Go** through an LLVM-based
-  Go compiler (TinyGo, Gollvm or LLGo). Owner: "Lets add as a step 6 …", then, after the assessment, "maybe
-  that was a bad idea. lets scrap that one." Do not re-propose without new facts
-  *Why:* The assessment that preceded the drop (full text: `git show f5a2f2d:cmem/roadmap.md`, § "The
-  development stages"): the pass could take their LLVM IR, but the cost was porting Go's runtime (its GC,
-  scheduler, moving stacks, pointer↔integer casts, assembly) onto Fil-C's model, matching the LLVM version,
-  and breaking the clean slate's "fully Zig" rule (the front ends are Go or C++); the gain was limited because
-  Go is already memory-safe outside `unsafe` and cgo
-
 - **DD-43 · 2026-11-19** — 🔒 **`cmem/` follows the workspace memory guide** (owner, 2026-11-17; letter H38):
   `STATE.md` read first; `INDEX.md` a router only; rules in `working-rules.md`; tables became ID'd lists
   *Why:* INDEX.md was 8.2 KB of rules, history and routes, read every session
@@ -271,8 +262,17 @@ rows stood). Elsewhere: the zail language (DD-27–30, 34, 39, 42, and its open 
 - **DD-50 · 2026-11-27** — 🔒 **Merged branches are deleted locally** (owner: "any branches on this
   machine should be deleted as they hold old information on this project"). Replaces "keep the branches"
   (2026-10-08). The 50 merged local branches were deleted with `git branch -d`; `main` is the only one.
-  The rule: `best-practices.md` § 7. Branches on GitHub are not touched by it
+  The rule: `best-practices.md` § 7. The same day (owner: "yes"), GitHub's six merged branches were
+  deleted too (each checked an ancestor of `origin/main` first); `main` is the only branch there
   *Why:* each `--no-ff` merge commit on `main` already records the work; the branches only kept stale names
+
+- **DD-51 · 2026-11-27** — 🔒 **"push" sends the working branch to its branch on GitHub; "merge to main"
+  merges it, pushes `main` and prunes the branch** (owner: "pushing should mean push to the branch on
+  github. 'merge to main' should merge the branch to main and prune the branch afterwards"). Replaces, for
+  zailc, the Owner commands' "push" (letter H34, 2026-11-10: merge, then push `main` and the branch), and an
+  earlier answer the same day ("delete before push", which left unfinished work only on the drive).
+  "release" now starts from "merge to main". The steps: `working-rules.md` § Owner commands
+  *Why:* unfinished work gets a copy on GitHub at every "push", and `main` stays the only long-lived branch
 
 How the memory rules changed: until 2026-11-19, INDEX.md held the policy, the triggers and the
 Owner commands, with a 10 KB bootstrap limit and the status line in `open-work.md` (workspace
