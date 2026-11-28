@@ -5,7 +5,7 @@ Updated: 2026-11-27, at the end of the session
 ## Version
 - Released: nothing; `build.zig.zon` reads `0.1.0` (the first release will be `0.0.1`, the MVP)
 - Release gate (`.github/release-gate`): `closed`
-- Working branch: `main` only (merged branches are deleted locally, DD-50); GitHub keeps five old ones
+- Working branch: `main` only (merged branches are deleted locally, DD-50); GitHub keeps every pushed one
 
 ## Now
 - zailc is a clean slate: a new implementation entirely in Zig 0.17.1, with zilc as its reference corpus
