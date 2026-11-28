@@ -172,7 +172,7 @@ reduced and confirmed the same night.
    - **Upstream alone:** every run used only the release tarball's `clang++` and its own runtime
      (no zailc object, static and dynamic links both), so zailc is not involved. zailc's runtime
      then reproduces it identically (`link-run.ts`), which is the oracle behaving correctly.
-   - **Reduction** (all with the tarball, -O1, sources in `~/zailc-work/reduce-w7`): the ten-frame
+   - **Reduction** (all with the tarball, -O1, sources in `work/reduce-w7`, gitignored): the ten-frame
      throw with an empty destructor passes; a rethrow (`throw;`) alone passes; a deep throw
      without destructors passes; one frame with an EMPTY destructor passes. A destructor that
      increments a GLOBAL panics at recursion depth 0, 1, 3 and through an intermediate frame, at
@@ -181,7 +181,7 @@ reduced and confirmed the same night.
      through a pointer to the caller's local instead of a global; everything at -O0.
    - **Root cause, CONFIRMED 2026-10-09** (each link measured; IR from the tarball's clang++
      -O1, `-mllvm -print-before-all/-print-after-all` filtered to `main`; files in
-     `~/zailc-work/w7-ir`):
+     `work/w7-ir`, gitignored):
      1. **Into the pass the IR is correct.** `FilPizlonatorPass` runs at clang's early
         simplification point (`clang/lib/CodeGen/BackendUtil.cpp:1133`), after `t` and `~G` are
         inlined into `main`. In the IR it receives, `lpad.i` starts with `landingpad`, then

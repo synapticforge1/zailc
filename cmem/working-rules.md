@@ -65,8 +65,8 @@ floor: `../workspace/cmem/working-rules.md` and `tooling-rules.md`; this repo's 
 - "commit" ends with an empty scratchpad. Sub-agents work under the main session's scratchpad,
   and the main session removes their folders; a reviewer's brief says so.
 - The WSL work area `~/zailc-work` is a cache and build area, not scratch: a session that adds a
-  folder there removes it when its item is cleared. Kept there (2026-11-19, 1.8 GB): the folders the
-  tools read or write (`gen`, `link`, `out`, `ref`, `tools-check`, the Zig caches) and W-7's evidence.
+  folder there removes it when its item is cleared. Kept there: what the tools rebuild (`gen`, `link`,
+  `out`, `ref`, `tools-check`, the Zig caches). Records go in the repo's gitignored `work/` (2026-11-27).
 - Project notes live in `cmem/`, never only in the assistant's per-project memory folder.
 
 ## Owner commands: "commit", "push", "release" (owner, 2026-11-10)

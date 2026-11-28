@@ -17,8 +17,8 @@ re-filled as the new compiler arrives.
 
 ## Private-data paths (§ 1.1, § 5) — reviewers never read or copy these
 
-- `cmem/local/` (gitignored): this machine's real paths, git settings, and the pre-purge history
-  bundle `zailc-pre-purge-2026-10-27.bundle`, which still holds drive paths.
+- `cmem/local/` (gitignored): this machine's real paths and git settings (the pre-purge history
+  bundle that held drive paths was deleted 2026-11-27).
 - `.claude/settings.local.json` (gitignored): per-machine tool settings with machine paths.
 - WSL work areas `~/zailc-work`, `~/zilc-work` (caches, oracle trees, Fil-C sources); readable as
   inputs, never quoted by path in a finding.
