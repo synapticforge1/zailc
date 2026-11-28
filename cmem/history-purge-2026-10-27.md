@@ -15,7 +15,7 @@ maintainer address on commits is allowed and was not touched (owner, 2026-10-26)
   `C:\Users\<user>\`. Commit messages and author/committer fields carried none. No tags existed.
 - **Backup first:** `git bundle create … --all` (30 refs, `bundle verify` ok), kept in the
   gitignored `cmem/local/` of the development checkout — it still holds the paths, so it never
-  leaves that machine.
+  leaves that machine. Deleted 2026-11-27 (owner), before the project drive left it.
 - **Rewrite:** `git filter-branch --index-filter` over every local branch (`--branches`, 25),
   replacing those strings INSIDE the blobs that held them (`cat-file` → replace →
   `hash-object -w --no-filters` → `update-index --index-info`). No checkout, so no line-ending

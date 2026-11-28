@@ -268,6 +268,12 @@ rows stood). Elsewhere: the zail language (DD-27–30, 34, 39, 42, and its open 
   `STATE.md` read first; `INDEX.md` a router only; rules in `working-rules.md`; tables became ID'd lists
   *Why:* INDEX.md was 8.2 KB of rules, history and routes, read every session
 
+- **DD-50 · 2026-11-27** — 🔒 **Merged branches are deleted locally** (owner: "any branches on this
+  machine should be deleted as they hold old information on this project"). Replaces "keep the branches"
+  (2026-10-08). The 50 merged local branches were deleted with `git branch -d`; `main` is the only one.
+  The rule: `best-practices.md` § 7. Branches on GitHub are not touched by it
+  *Why:* each `--no-ff` merge commit on `main` already records the work; the branches only kept stale names
+
 How the memory rules changed: until 2026-11-19, INDEX.md held the policy, the triggers and the
 Owner commands, with a 10 KB bootstrap limit and the status line in `open-work.md` (workspace
 `memory-conventions.md`, now archived). STATE.md replaced the status line. The rules moved to

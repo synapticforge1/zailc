@@ -92,7 +92,7 @@ Each item: **date** — gate.
 
 - **2026-10-08 (evening)** — musl headers
   *result:* **OK, identical**: upstream 219 files = zailc-gen 219 files, x86_64, oracle built with host clang
-  in `~/zailc-work/ref/yolomusl`
+  in `~/zailc-work/ref/yolomusl` (kept in `work/ref.tar.gz`)
 
 - **2026-10-08 (evening)** — libpas symbols
   *result:* **OK**: 178 objects built (upstream's archive has 178 `pas-pizlo-release` objects), 177 identical

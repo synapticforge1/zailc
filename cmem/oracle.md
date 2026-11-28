@@ -96,7 +96,7 @@ Each item: **what** — path.
   `pizfix/os-include`, `pizfix/stdfil-include` (but NO `yolo-include`: that is generated). **The object
   oracle, and the `-Dpizfix` for `zig build libpas`**
 
-- **musl header oracle** — `~/zailc-work/ref/yolomusl/out/include`
+- **musl header oracle** — `~/zailc-work/ref/yolomusl/out/include` (the 2026-10-22 tree: `work/ref.tar.gz`)
   *identity:* produced by `verify-musl-headers.ts` from the pinned tree with the host clang (`config.mak`
   there records configure's flag set, useful for the yolo musl library item)
 
@@ -116,8 +116,8 @@ Each item: **what** — path.
 - **Ruby (for the generator oracle)** — `/usr/bin/ruby`
   *identity:* 3.3.8
 
-zailc's own work area is `~/zailc-work` (`WORK`): `ref/` holds oracle outputs, `gen/` and `out/`
-zailc's, `zig-cache/` and `zig-global-cache/` Zig's.
+zailc's own work area is `~/zailc-work` (`WORK`): `ref/` holds oracle outputs (rebuilt by the verify tools;
+the 2026-10-22 copy is `work/ref.tar.gz`, gitignored), `gen/` and `out/` zailc's, the Zig caches Zig's.
 
 ## Reference values (Fil-C v0.686)
 

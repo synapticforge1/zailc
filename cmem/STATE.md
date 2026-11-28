@@ -1,16 +1,17 @@
 # STATE: zailc
 
-Updated: 2026-11-19, at the end of the session
+Updated: 2026-11-27, at the end of the session
 
 ## Version
 - Released: nothing; `build.zig.zon` reads `0.1.0` (the first release will be `0.0.1`, the MVP)
 - Release gate (`.github/release-gate`): `closed`
-- Working branch: `chore/memory-guide-2026-11-19`
+- Working branch: `chore/drive-handoff-2026-11-27` (merged into `main`; merged branches are deleted locally, DD-50)
 
 ## Now
 - zailc is a clean slate: a new implementation entirely in Zig 0.17.1, with zilc as its reference corpus
 - Nothing of the new implementation exists yet; the existing code is the 0.686 history, not a base
-- `cmem/` migrated to the workspace memory guide (H38, all seven steps); size check clean but the held ★ copy
+- `cmem/` migrated to the memory guide (H38); size check clean but the held ★ copy
+- Ready for the drive to leave the dev machine: work-area records in the gitignored `work/`; old branches gone
 
 ## Review
 - Run for: none in progress

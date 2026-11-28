@@ -15,3 +15,6 @@ node_modules/
 # The root CLAUDE.md points at cmem/STATE.md and cmem/INDEX.md only, and is never tracked
 # (workspace memory guide, letter H38).
 /CLAUDE.md
+# Work-area records moved off the dev machine (ref oracle trees, the W-7 reduction); never
+# tracked. How to rebuild them: cmem/local/environment.md § Work area.
+/work/
